@@ -1,0 +1,29 @@
+name: Jobs Test
+on: push
+jobs:
+  validate_html:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: Validate Html files
+        run: test -f index.html
+
+  validate_js:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name : Validate JS file
+        run: test -f index.js
+
+  validate_code:
+    # needs: [validate_html, validate_js]
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: Validate Js code
+        run: npx htmlhint --check index.html
+      - name: Validate Js code
+        run: node --check index.js
