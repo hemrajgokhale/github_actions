@@ -1,0 +1,13 @@
+name: Second WorlkFlow
+on: push
+jobs:
+  hello_job:
+    runs-on: windows-latest
+    steps:
+      - name: welcome
+        run: echo "This is a second work flow"
+    bye_job:
+    runs-on: windows-latest
+    steps:
+      - name: bye
+        run: echo "Bye"
