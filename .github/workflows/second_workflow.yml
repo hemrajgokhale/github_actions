@@ -6,7 +6,7 @@ jobs:
     steps:
       - name: welcome
         run: echo "This is a second work flow"
-    bye_job:
+  bye_job:
     runs-on: windows-latest
     steps:
       - name: bye
