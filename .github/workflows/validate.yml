@@ -9,5 +9,6 @@ jobs:
       - name: Validate Html files
         run: test -f index.html
       - name: Validate JS file
-        shell: bash
         run: test -f index.js
+      - name: Validate Js code
+        run: node --check index.js
