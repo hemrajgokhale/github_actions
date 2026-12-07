@@ -18,7 +18,7 @@ jobs:
         run: test -f index.js
 
   validate_code:
-    # needs: [validate_html, validate_js]
+    needs: [validate_html, validate_js]
     runs-on: windows-latest
     steps:
       - name: Checkout code
