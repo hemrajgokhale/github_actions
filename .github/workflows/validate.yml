@@ -1,0 +1,12 @@
+name: validate files
+on: push
+jobs:
+  validate_files:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: Validate Html files
+        run: test -f index.html
+      - name: Validate JS file
+        run: test -f index.js
