@@ -8,3 +8,5 @@ jobs:
         run: echo "This is a first work flow"
       - name: Github Bye
         run: echo "End"
+      - name: fail jobs intentionally
+        run: exit 1
