@@ -1,5 +1,7 @@
 name: Second WorlkFlow
-on: push
+on: 
+  push: 
+  workflow_dispatch: 
 jobs:
   hello_job:
     runs-on: windows-latest
