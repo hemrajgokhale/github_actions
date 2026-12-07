@@ -6,6 +6,7 @@ on:
       - completed
 jobs:
   validate_html:
+    if: ${{github.event.workflow_run.conclusion == 'success'}}
     runs-on: windows-latest
     steps:
       - name: Checkout code
