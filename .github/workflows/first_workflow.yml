@@ -1,10 +1,10 @@
 name: First WorkFlow
 on: workflow_dispatch
-jobs: 
+jobs:
   first_job:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: Hello Github Actions
-        run: echo "This is a first work flow
+        run: echo "This is a first work flow"
       - name: Github Bye
         run: echo "End"
