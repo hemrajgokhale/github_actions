@@ -1,5 +1,9 @@
 name: First WorkFlow
-on: push
+on: 
+  push:
+    pull_request:
+      branches:
+        - main
 jobs:
   first_job:
     runs-on: windows-latest
